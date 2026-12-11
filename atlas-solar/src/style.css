@@ -58,15 +58,24 @@
 
 }
 
+html {
+  scroll-behavior: smooth; /* Faz todos os links de âncora deslizarem suavemente */
+  scroll-padding-top: 80px; /* Evita que o menu fixo cubra o título da seção ao parar */
+}
+
 
 /* =================================
    HEADER
 ================================= */
 
 .header {
-    width: 100%;
-    background-color: var(--color-surface);
-    border-bottom: var(--border-default);
+  position: sticky; /* Gruda o menu no topo da tela ao rolar */
+  top: 0;
+  z-index: 100; /* Garante que o menu fique sempre acima dos cards e do mapa 3D */
+  width: 100%;
+  background-color: rgba(17, 27, 48, 0.85); /* Fundo levemente translúcido */
+  backdrop-filter: blur(10px); /* Efeito vidro fosco moderno */
+  border-bottom: var(--border-default);
 }
 
 .navbar {
