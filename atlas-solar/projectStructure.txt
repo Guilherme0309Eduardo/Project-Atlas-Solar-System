@@ -1,0 +1,55 @@
+############## Definição de escopo do projeto ####################
+
+1- Visão do projeto:
+Uma plataforma interativa e educacional sobre o sistema solar, planetas, satélites naturais, corpos celestes. Navegação simples e fácil para encontrar curiosidades e informações.
+
+2- Funcionalidades:
+Usuário pode: explorar o sistema solar por seções separadas, visualizar e encontrar informações resumidas sobre planetas, sol e outros corpos celestes em cards. Acessar janela com informações completas. Filtrar planetas por categoria. Selecionar dois planetas e comparar suas características. Acessar uma janela de exploração espacial, com um modelo intuitivo do espaço e do sistema solar (parecido com o da nasa: Representação visual do Sol e dos oito planetas. Clicar em um planeta para visualizar informações. Identificar a ordem dos planetas. Mostrar as distâncias aproximadas em relação ao Sol).
+
+3- Design e experiência visual
+sugestão inicial:
+Elemento	Direção visual
+Fundo	Azul-marinho ou preto espacial
+Cards	Tons escuros com bordas discretas
+Destaques	Azul, ciano ou roxo
+Tipografia	Moderna e de fácil leitura
+Imagens	Fotografias reais dos planetas
+Interações	Transições suaves e efeitos de hover
+
+############### Divisão de etapas do desenvolvimento #########
+
+Etapa 1 — Estrutura e identidade visual
+- Definir cores, fontes e estilo.
+- Criar cabeçalho e navegação.
+- Organizar a estrutura HTML.
+- Construir o layout dos cards.
+
+
+Etapa 2 — Dados e exploração
+- Organizar os dados dos oito planetas.
+- Criar os cards dinamicamente.
+- Adicionar imagens.
+- Implementar filtros e pesquisa.
+- Criar visualização detalhada dos planetas.
+
+
+Etapa 3 — Interatividade
+- Comparação entre planetas.
+- Ordenação por distância, diâmetro e outras características.
+- Janelas de detalhes.
+- Animações e transições.
+
+
+Etapa 4 — Expansão do Atlas
+- Adicionar luas.
+- Adicionar planetas anões.
+- Adicionar asteroides e cometas.
+- Criar uma seção de curiosidades.
+
+
+Etapa 5 — Finalização
+- Responsividade para celulares.
+- Revisar informações astronômicas.
+- Corrigir erros.
+- Melhorar desempenho e acessibilidade.
+- Publicar o projeto.

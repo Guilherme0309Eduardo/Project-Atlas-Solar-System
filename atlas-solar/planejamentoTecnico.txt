@@ -1,0 +1,85 @@
+# PLANEJAMENTO TÉCNICO — ATLAS DO SISTEMA SOLAR
+
+## 1. Estrutura de pastas e arquivos
+
+O projeto será organizado em pastas separadas por responsabilidade, facilitando a manutenção, localização e reutilização dos códigos.
+
+
+atlas-sistema-solar/
+│
+├── src/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── data/
+│   │   ├── components/
+│   │   └── pages/
+│   └── assets/
+│       ├── images/
+│       └── icons/
+│
+├── README.md
+└── .gitignore
+
+## 2. Responsabilidade dos diretórios
+
+- index.html: estrutura principal da aplicação.
+- css: arquivos responsáveis pela aparência e estilização.
+- js: códigos responsáveis pela lógica e funcionalidades.
+- js/data: armazenamento e organização dos dados astronômicos.
+- js/components: funções responsáveis pela criação de elementos reutilizáveis da interface.
+- js/pages: funcionalidades específicas das páginas e seções do Atlas.
+- assets/images: imagens dos planetas e demais corpos celestes.
+- assets/icons: ícones utilizados na interface.
+- README.md: documentação e apresentação geral do projeto.
+
+## 3. Organização do JavaScript
+
+O JavaScript será dividido em arquivos com responsabilidades específicas:
+
+- main.js: inicialização da aplicação e integração das funcionalidades.
+- planetas.js: armazenamento das informações dos oito planetas.
+- cardPlaneta.js: construção dinâmica dos cards dos planetas.
+- exploracao.js: implementação da visualização interativa do Sistema Solar.
+
+
+## 2. Identidade visual
+
+O projeto será composto por cores temáticas e chamativas de espaço 
+Planejamento inicial:
+
+-Elemento	Direção visual
+-Fundo	Azul-marinho ou preto espacial
+-Cards	Tons escuros com bordas discretas
+-Destaques	Azul, ciano ou roxo
+-Tipografia	Moderna e de fácil leitura
+-Imagens	Fotografias reais dos planetas
+-Interações	Transições suaves e efeitos de hover
+
+## 4. Tecnologias e ferramentas utilizadas
+
+### Tecnologias principais
+
+- HTML5: estruturação do conteúdo e dos elementos da aplicação.
+- CSS3: estilização, identidade visual, layouts, responsividade e animações.
+- JavaScript ES6+: lógica da aplicação, manipulação do DOM, organização dos dados, filtros, pesquisas e interatividade.
+
+### Ferramentas de desenvolvimento
+
+- Visual Studio Code: editor de código utilizado no desenvolvimento.
+- Live Server: execução local da aplicação e visualização das alterações em tempo real.
+- Git: controle de versão e histórico de alterações.
+- GitHub: hospedagem do repositório e documentação do projeto.
+
+### Tecnologias complementares (implementação futura)
+
+- Three.js: possibilidade de desenvolver visualizações tridimensionais e interativas do Sistema Solar.
+- NASA APIs: obtenção de dados e imagens astronômicas para enriquecer o conteúdo da plataforma.
+
+### Arquitetura inicial
+
+O projeto será desenvolvido inicialmente como uma aplicação front-end, sem necessidade de back-end ou banco de dados.
+
+Os dados astronômicos serão armazenados em arquivos JavaScript, organizados em módulos e consumidos pelas funcionalidades da aplicação.	

@@ -1,0 +1,1573 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+
+    /* 1. CORES */
+
+    --color-background: #080D1A;
+    --color-surface: #111B30;
+    --color-card: #192943;
+    --color-border: #263B59;
+
+    --color-primary: #38BDF8;
+    --color-secondary: #A78BFA;
+
+    --color-text: #F1F5F9;
+    --color-text-muted: #94A3B8;
+
+
+    /* 2. TIPOGRAFIA */
+
+    --font-primary: 'Inter', sans-serif;
+
+    --font-size-small: 14px;
+    --font-size-base: 16px;
+    --font-size-subtitle: 18px;
+    --font-size-card-title: 22px;
+    --font-size-section-title: 28px;
+    --font-size-main-title: 40px;
+
+
+    /*3. ESPAÇAMENTOS */
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-12: 48px;
+    --space-16: 64px;
+
+
+    /* 4. BORDAS, CANTOS E SOMBRAS */
+
+    --border-default: 1px solid var(--color-border);
+
+    --radius-button: 8px;
+    --radius-card: 12px;
+    --radius-panel: 16px;
+
+    --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.25);
+
+
+    /* 5. TRANSIÇÕES */
+
+    --transition-default: 250ms ease;
+
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+    width: 100%;
+    background-color: var(--color-surface);
+    border-bottom: var(--border-default);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-4);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.logo span {
+    color: var(--color-primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: var(--font-size-base);
+
+    transition: var(--transition-default);
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+    min-height: 500px;
+    padding: var(--space-16) var(--space-4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #192943 0%,
+            #111B30 45%,
+            #080D1A 100%
+        );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    margin-top: var(--space-4);
+    font-size: var(--font-size-main-title);
+    line-height: 1.2;
+}
+
+.hero p {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-8);
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-subtitle);
+}
+
+        /* BOTÃO PRIMÁRIO */
+
+.btn-primary {
+    display: inline-block;
+
+    padding: var(--space-3) var(--space-6);
+
+    background-color: var(--color-primary);
+    color: var(--color-background);
+
+    border-radius: var(--radius-button);
+
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: var(--transition-default);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.25);
+}
+
+
+    /* SEÇÃO DE PLANETAS */
+
+.planetas-section {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: var(--space-16) var(--space-4);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.section-label {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.section-header h2 {
+    font-size: var(--font-size-section-title);
+    margin-top: var(--space-3);
+}
+
+.section-header p {
+    color: var(--color-text-muted);
+    margin-top: var(--space-2);
+}
+
+
+    /* GRID DE PLANETAS */
+
+.planetas-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: var(--space-6);
+}
+
+
+/* =================================
+   CARD DE PLANETA
+================================= */
+
+.card-planeta {
+    background-color: var(--color-card);
+
+    border: var(--border-default);
+    border-radius: var(--radius-card);
+
+    padding: var(--space-4);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+
+    transition: var(--transition-default);
+}
+
+.card-planeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+
+    box-shadow: var(--shadow-card);
+}
+
+.card-planeta img {
+    width: 100%;
+    height: 180px;
+
+    object-fit: contain;
+}
+
+.card-planeta h3 {
+    font-size: var(--font-size-card-title);
+}
+
+.card-planeta p {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-small);
+}
+
+.card-planeta .distancia {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    margin-top: var(--space-2);
+}
+
+
+    /* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .planetas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .planetas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header h2 {
+        font-size: 24px;
+    }
+}
+
+
+    /* CONTROLES DOS PLANETAS */
+
+.planetas-controles {
+    display: flex;
+    gap: var(--space-4);
+
+    margin-bottom: var(--space-8);
+}
+
+.planetas-controles input,
+.planetas-controles select {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+
+    padding: var(--space-3);
+
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+
+    outline: none;
+}
+
+.planetas-controles input {
+    flex: 1;
+}
+
+.planetas-controles input:focus,
+.planetas-controles select:focus {
+    border-color: var(--color-primary);
+}
+
+.planetas-controles select {
+    cursor: pointer;
+}
+
+@media (max-width: 550px) {
+    .planetas-controles {
+        flex-direction: column;
+    }
+}
+
+
+/* Janela de detalhes dos planetas */
+.modal-planeta {
+    width: min(600px, 90%);
+    max-height: 85vh;
+    margin: auto;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: var(--border-default);
+    border-radius: var(--radius-panel);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+
+    /* Define que a janela terá até 600 pixels de largura, mas nunca ocupará mais de 90% da largura disponível. */
+}
+
+/* Fundo atrás da janela */
+.modal-planeta::backdrop { 
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
+
+    /*pseudoelemento do HTML <dialog>. Permite estilizar o fundo que aparece atrás da janela quando ela é aberta com showModal(). */
+}
+
+/* Conteúdo interno */
+.modal-conteudo {
+    position: relative;
+    padding: var(--space-8);
+}
+
+/* Botão de fechar */
+.fechar-modal {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+
+    width: 36px;
+    height: 36px;
+
+    background-color: var(--color-card);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: 50%;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: var(--transition-default);
+}
+
+.fechar-modal:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+/* Nome do planeta */
+.modal-conteudo h2 {
+    color: var(--color-primary);
+    font-size: 30px;
+    margin-bottom: var(--space-2);
+}
+
+/* Classificação */
+.modal-conteudo > p {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-6);
+}
+
+/* Informações */
+.modal-informacoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+}
+
+.modal-informacoes p {
+    padding: var(--space-3);
+    background-color: var(--color-card);
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+    font-size: var(--font-size-small);
+}
+
+.modal-informacoes span {
+    display: block;
+    margin-top: var(--space-2);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Responsividade */
+@media (max-width: 550px) {
+    .modal-conteudo {
+        padding: var(--space-6);
+    }
+
+    .modal-informacoes {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.btn-detalhes {
+    margin-top: var(--space-3);
+    padding: var(--space-3);
+
+    background-color: transparent;
+    color: var(--color-primary);
+
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-button);
+
+    font-weight: 600;
+    transition: var(--transition-default);
+}
+
+.btn-detalhes:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* Seção de comparação */
+.comparacao-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-16) var(--space-4);
+}
+
+/* Seletores */
+.comparacao-controles {
+    display: flex;
+    align-items: end;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.comparacao-controles div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.comparacao-controles label {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-small);
+}
+
+.comparacao-controles select {
+    width: 100%;
+    padding: var(--space-3);
+
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+}
+
+.comparacao-controles select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Botão */
+.comparacao-controles button {
+    white-space: nowrap;
+}
+
+/* Resultado */
+#resultado-comparacao {
+    overflow-x: auto;
+}
+
+#resultado-comparacao h3 {
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-card-title);
+    color: var(--color-primary);
+}
+
+/* Tabela */
+#resultado-comparacao table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+}
+
+#resultado-comparacao th,
+#resultado-comparacao td {
+    padding: var(--space-4);
+    text-align: left;
+    border-bottom: var(--border-default);
+}
+
+#resultado-comparacao th {
+    background-color: var(--color-card);
+    color: var(--color-primary);
+}
+
+#resultado-comparacao td {
+    color: var(--color-text-muted);
+}
+
+#resultado-comparacao tr:last-child td {
+    border-bottom: none;
+}
+
+/* overflow-x: auto
+Permite rolagem horizontal quando a tabela não cabe na tela. Isso é importante para dispositivos móveis.
+
+white-space: nowrap
+Impede que o texto do botão seja dividido em várias linhas. */
+
+/* Responsividade */
+@media (max-width: 650px) {
+    .comparacao-controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .comparacao-controles button {
+        width: 100%;
+    }
+
+    #resultado-comparacao th,
+    #resultado-comparacao td {
+        padding: var(--space-2);
+        font-size: var(--font-size-small);
+    }
+}
+
+
+/* Seção de exploração */
+.exploracao-section {
+    padding: var(--space-16) var(--space-4);
+    overflow: hidden;
+}
+
+/* Área de visualização */
+.sistema-solar {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    aspect-ratio: 1;
+    margin: var(--space-8) auto;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #111B30 0%,
+        #080D1A 75%
+    );
+}
+
+/* Sol */
+.sol {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 48px;
+    height: 48px;
+
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+
+    background: radial-gradient(circle, #FFF3A3, #F59E0B);
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.8);
+    z-index: 2;
+}
+
+/* Órbitas */
+.orbita {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: var(--diametro-orbita);
+    height: var(--diametro-orbita);
+
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 50%;
+}
+
+/* Planetas */
+.planeta-orbita {
+    position: absolute;
+    top: 50%;
+    left: calc(50% + var(--raio-orbita));
+
+    width: 13px;
+    height: 13px;
+
+    transform: translate(-50%, -50%);
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.planeta-orbita:hover {
+    transform: translate(-50%, -50%) scale(1.6);
+    box-shadow: 0 0 15px currentColor;
+}
+
+/* Cores por categoria */
+.tipo-rochoso {
+    background-color: #C78B65;
+    color: #C78B65;
+}
+
+.tipo-gasoso {
+    background-color: #E8C58A;
+    color: #E8C58A;
+}
+
+.tipo-gelado {
+    background-color: #67D4E8;
+    color: #67D4E8;
+}
+
+/* Painel de informações */
+.info-exploracao {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: var(--space-6);
+
+    background-color: var(--color-surface);
+    border: var(--border-default);
+    border-radius: var(--radius-card);
+}
+
+.info-exploracao h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--space-2);
+}
+
+.info-exploracao p {
+    color: var(--color-text-muted);
+}
+
+@media (max-width: 550px) {
+    .sol {
+        width: 32px;
+        height: 32px;
+    }
+
+    .planeta-orbita {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+
+    /* 1. CORES */
+
+    --color-background: #080D1A;
+    --color-surface: #111B30;
+    --color-card: #192943;
+    --color-border: #263B59;
+
+    --color-primary: #38BDF8;
+    --color-secondary: #A78BFA;
+
+    --color-text: #F1F5F9;
+    --color-text-muted: #94A3B8;
+
+
+    /* 2. TIPOGRAFIA */
+
+    --font-primary: 'Inter', sans-serif;
+
+    --font-size-small: 14px;
+    --font-size-base: 16px;
+    --font-size-subtitle: 18px;
+    --font-size-card-title: 22px;
+    --font-size-section-title: 28px;
+    --font-size-main-title: 40px;
+
+
+    /*3. ESPAÇAMENTOS */
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-12: 48px;
+    --space-16: 64px;
+
+
+    /* 4. BORDAS, CANTOS E SOMBRAS */
+
+    --border-default: 1px solid var(--color-border);
+
+    --radius-button: 8px;
+    --radius-card: 12px;
+    --radius-panel: 16px;
+
+    --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.25);
+
+
+    /* 5. TRANSIÇÕES */
+
+    --transition-default: 250ms ease;
+
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+    width: 100%;
+    background-color: var(--color-surface);
+    border-bottom: var(--border-default);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-4);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.logo span {
+    color: var(--color-primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: var(--font-size-base);
+
+    transition: var(--transition-default);
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+    min-height: 500px;
+    padding: var(--space-16) var(--space-4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #192943 0%,
+            #111B30 45%,
+            #080D1A 100%
+        );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    margin-top: var(--space-4);
+    font-size: var(--font-size-main-title);
+    line-height: 1.2;
+}
+
+.hero p {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-8);
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-subtitle);
+}
+
+        /* BOTÃO PRIMÁRIO */
+
+.btn-primary {
+    display: inline-block;
+
+    padding: var(--space-3) var(--space-6);
+
+    background-color: var(--color-primary);
+    color: var(--color-background);
+
+    border-radius: var(--radius-button);
+
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: var(--transition-default);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.25);
+}
+
+
+    /* SEÇÃO DE PLANETAS */
+
+.planetas-section {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: var(--space-16) var(--space-4);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.section-label {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.section-header h2 {
+    font-size: var(--font-size-section-title);
+    margin-top: var(--space-3);
+}
+
+.section-header p {
+    color: var(--color-text-muted);
+    margin-top: var(--space-2);
+}
+
+
+    /* GRID DE PLANETAS */
+
+.planetas-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: var(--space-6);
+}
+
+
+/* =================================
+   CARD DE PLANETA
+================================= */
+
+.card-planeta {
+    background-color: var(--color-card);
+
+    border: var(--border-default);
+    border-radius: var(--radius-card);
+
+    padding: var(--space-4);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+
+    transition: var(--transition-default);
+}
+
+.card-planeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+
+    box-shadow: var(--shadow-card);
+}
+
+.card-planeta img {
+    width: 100%;
+    height: 180px;
+
+    object-fit: contain;
+}
+
+.card-planeta h3 {
+    font-size: var(--font-size-card-title);
+}
+
+.card-planeta p {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-small);
+}
+
+.card-planeta .distancia {
+    color: var(--color-primary);
+    font-size: var(--font-size-small);
+    margin-top: var(--space-2);
+}
+
+
+    /* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .planetas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .planetas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header h2 {
+        font-size: 24px;
+    }
+}
+
+
+    /* CONTROLES DOS PLANETAS */
+
+.planetas-controles {
+    display: flex;
+    gap: var(--space-4);
+
+    margin-bottom: var(--space-8);
+}
+
+.planetas-controles input,
+.planetas-controles select {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+
+    padding: var(--space-3);
+
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+
+    outline: none;
+}
+
+.planetas-controles input {
+    flex: 1;
+}
+
+.planetas-controles input:focus,
+.planetas-controles select:focus {
+    border-color: var(--color-primary);
+}
+
+.planetas-controles select {
+    cursor: pointer;
+}
+
+@media (max-width: 550px) {
+    .planetas-controles {
+        flex-direction: column;
+    }
+}
+
+
+/* Janela de detalhes dos planetas */
+.modal-planeta {
+    width: min(600px, 90%);
+    max-height: 85vh;
+    margin: auto;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: var(--border-default);
+    border-radius: var(--radius-panel);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+
+    /* Define que a janela terá até 600 pixels de largura, mas nunca ocupará mais de 90% da largura disponível. */
+}
+
+/* Fundo atrás da janela */
+.modal-planeta::backdrop { 
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
+
+    /*pseudoelemento do HTML <dialog>. Permite estilizar o fundo que aparece atrás da janela quando ela é aberta com showModal(). */
+}
+
+/* Conteúdo interno */
+.modal-conteudo {
+    position: relative;
+    padding: var(--space-8);
+}
+
+/* Botão de fechar */
+.fechar-modal {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+
+    width: 36px;
+    height: 36px;
+
+    background-color: var(--color-card);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: 50%;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: var(--transition-default);
+}
+
+.fechar-modal:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+/* Nome do planeta */
+.modal-conteudo h2 {
+    color: var(--color-primary);
+    font-size: 30px;
+    margin-bottom: var(--space-2);
+}
+
+/* Classificação */
+.modal-conteudo > p {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-6);
+}
+
+/* Informações */
+.modal-informacoes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+}
+
+.modal-informacoes p {
+    padding: var(--space-3);
+    background-color: var(--color-card);
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+    font-size: var(--font-size-small);
+}
+
+.modal-informacoes span {
+    display: block;
+    margin-top: var(--space-2);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Responsividade */
+@media (max-width: 550px) {
+    .modal-conteudo {
+        padding: var(--space-6);
+    }
+
+    .modal-informacoes {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.btn-detalhes {
+    margin-top: var(--space-3);
+    padding: var(--space-3);
+
+    background-color: transparent;
+    color: var(--color-primary);
+
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-button);
+
+    font-weight: 600;
+    transition: var(--transition-default);
+}
+
+.btn-detalhes:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* Seção de comparação */
+.comparacao-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-16) var(--space-4);
+}
+
+/* Seletores */
+.comparacao-controles {
+    display: flex;
+    align-items: end;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.comparacao-controles div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.comparacao-controles label {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-small);
+}
+
+.comparacao-controles select {
+    width: 100%;
+    padding: var(--space-3);
+
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border: var(--border-default);
+    border-radius: var(--radius-button);
+
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+}
+
+.comparacao-controles select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Botão */
+.comparacao-controles button {
+    white-space: nowrap;
+}
+
+/* Resultado */
+#resultado-comparacao {
+    overflow-x: auto;
+}
+
+#resultado-comparacao h3 {
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-card-title);
+    color: var(--color-primary);
+}
+
+/* Tabela */
+#resultado-comparacao table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+}
+
+#resultado-comparacao th,
+#resultado-comparacao td {
+    padding: var(--space-4);
+    text-align: left;
+    border-bottom: var(--border-default);
+}
+
+#resultado-comparacao th {
+    background-color: var(--color-card);
+    color: var(--color-primary);
+}
+
+#resultado-comparacao td {
+    color: var(--color-text-muted);
+}
+
+#resultado-comparacao tr:last-child td {
+    border-bottom: none;
+}
+
+/* overflow-x: auto
+Permite rolagem horizontal quando a tabela não cabe na tela. Isso é importante para dispositivos móveis.
+
+white-space: nowrap
+Impede que o texto do botão seja dividido em várias linhas. */
+
+/* Responsividade */
+@media (max-width: 650px) {
+    .comparacao-controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .comparacao-controles button {
+        width: 100%;
+    }
+
+    #resultado-comparacao th,
+    #resultado-comparacao td {
+        padding: var(--space-2);
+        font-size: var(--font-size-small);
+    }
+}
+
+
+/* Seção de exploração */
+.exploracao-section {
+    padding: var(--space-16) var(--space-4);
+    overflow: hidden;
+}
+
+/* Área de visualização */
+.sistema-solar {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    aspect-ratio: 1;
+    margin: var(--space-8) auto;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #111B30 0%,
+        #080D1A 75%
+    );
+}
+
+/* Sol */
+.sol {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 48px;
+    height: 48px;
+
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+
+    background: radial-gradient(circle, #FFF3A3, #F59E0B);
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.8);
+    z-index: 2;
+}
+
+/* Órbitas */
+.orbita {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: var(--diametro-orbita);
+    height: var(--diametro-orbita);
+
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 50%;
+}
+
+/* Planetas */
+.planeta-orbita {
+    position: absolute;
+    top: 50%;
+    left: calc(50% + var(--raio-orbita));
+
+    width: 13px;
+    height: 13px;
+
+    transform: translate(-50%, -50%);
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.planeta-orbita:hover {
+    transform: translate(-50%, -50%) scale(1.6);
+    box-shadow: 0 0 15px currentColor;
+}
+
+/* Cores por categoria */
+.tipo-rochoso {
+    background-color: #C78B65;
+    color: #C78B65;
+}
+
+.tipo-gasoso {
+    background-color: #E8C58A;
+    color: #E8C58A;
+}
+
+.tipo-gelado {
+    background-color: #67D4E8;
+    color: #67D4E8;
+}
+
+/* Painel de informações */
+.info-exploracao {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: var(--space-6);
+
+    background-color: var(--color-surface);
+    border: var(--border-default);
+    border-radius: var(--radius-card);
+}
+
+.info-exploracao h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--space-2);
+}
+
+.info-exploracao p {
+    color: var(--color-text-muted);
+}
+
+@media (max-width: 550px) {
+    .sol {
+        width: 32px;
+        height: 32px;
+    }
+
+    .planeta-orbita {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+.btn-reset-camera {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  padding: 8px 16px;
+  background-color: rgba(17, 27, 48, 0.85);
+  color: var(--color-primary);
+  border: var(--border-default);
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+  transition: var(--transition-default);
+}
+
+.btn-reset-camera:hover {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+/* Rótulos 2D flutuantes estilo NASA Eyes */
+.planet-label {
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  background-color: rgba(8, 13, 26, 0.7);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+  pointer-events: auto; /* Permite clicar direto no nome! */
+  transition: all 0.2s ease;
+  margin-top: -22px; /* Desloca um pouco para cima do centro do planeta */
+}
+
+.planet-label:hover {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  border-color: var(--color-primary);
+  transform: scale(1.1);
+}
+
+/* =================================
+   CONTROLES DE SIMULAÇÃO (HUD 3D)
+================================= */
+.sim-controls {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 18px;
+  background-color: rgba(17, 27, 48, 0.9);
+  color: var(--color-text); /* Deixa o texto "Velocidade" e "Data Real" branco! */
+  border: var(--border-default);
+  border-radius: var(--radius-button);
+  backdrop-filter: blur(6px);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+
+.sim-controls button {
+  padding: 6px 12px;
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-default);
+}
+
+.sim-controls button:hover {
+  opacity: 0.9;
+}
+
+.sim-controls input[type="range"] {
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* =================================
+   CARDS E COMPARAÇÃO DO ATLAS
+================================= */
+.planeta-card {
+  background-color: var(--color-card);
+  border: var(--border-default);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-default);
+  cursor: pointer;
+}
+
+.planeta-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
+}
+
+.planeta-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: var(--space-3);
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.25);
+}
+
+.comparacao-tabela {
+  width: 100%;
+  max-width: 800px;
+  margin: var(--space-6) auto 0;
+  border-collapse: collapse;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: var(--border-default);
+}
+
+.comparacao-tabela th,
+.comparacao-tabela td {
+  padding: 12px 16px;
+  border-bottom: var(--border-default);
+  text-align: center;
+}
+
+.comparacao-tabela th {
+  background-color: var(--color-card);
+  color: var(--color-primary);
+}
+
+/* Ajuste automático quando o mapa entra em Tela Cheia */
+.sistema-solar:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+  border: none;
+}
+
+.top-right-controls {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+}
+
+.top-right-controls .btn-reset-camera {
+  position: static; /* Agora alinhado lado a lado dentro do grupo */
+}
+
+.sim-controls input[type="date"] {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: var(--border-default);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-family: var(--font-primary);
+  cursor: pointer;
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Atlas do Sistema Solar</title>
+
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+
+  <!-- 1. Cabeçalho -->
+
+  <header class="header">
+    <nav class="navbar">
+      <h1 class="logo">Atlas<span>.</span></h1>
+
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#planetas">Planetas</a></li>
+        <li><a href="#exploracao">Exploração</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#comparacao">Comparação</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <!-- 2. Apresentação -->
+  <main>
+
+
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+
+        <span class="hero-label">UMA JORNADA PELO UNIVERSO</span>
+
+        <h2>Explore o Sistema Solar</h2>
+
+        <p>
+          Descubra os planetas, suas características
+          e os mistérios do nosso sistema planetário.
+        </p>
+
+        <a href="#planetas" class="btn-primary">
+          Iniciar exploração
+        </a>
+
+      </div>
+    </section>
+
+
+
+    <!-- 3. Planetas -->
+
+    <section id="planetas" class="planetas-section">
+
+      <div class="section-header">
+        <span class="section-label">NOSSA VIZINHANÇA CÓSMICA</span>
+
+        <h2>Conheça os planetas</h2>
+
+        <p>
+          Explore os oito planetas que compõem
+          o nosso Sistema Solar.
+        </p>
+      </div>
+
+
+      <div class="planetas-controles">
+
+        <input type="text" id="busca-planeta" placeholder="Pesquisar planeta...">
+
+        <select id="filtro-categoria">
+          <option value="todos">Todas as categorias</option>
+          <option value="rochoso">Rochosos</option>
+          <option value="gasoso">Gigantes gasosos</option>
+          <option value="gelado">Gigantes de gelo</option>
+        </select>
+
+      </div>
+
+      <div id="lista-planetas" class="planetas-grid">
+        <!-- Cards gerados pelo JavaScript -->
+
+      </div>
+
+
+<dialog id="modal-planeta" class="modal-planeta">
+
+    <div class="modal-conteudo">
+
+        <button id="fechar-modal" class="fechar-modal">
+            &times;
+        </button>
+
+        <h2 id="modal-nome"></h2>
+
+        <p id="modal-classificacao"></p>
+
+        <div class="modal-informacoes">
+            <p>Diâmetro: <span id="modal-diametro"></span></p>
+            <p>Massa: <span id="modal-massa"></span></p>
+            <p>Temperatura média: <span id="modal-temperatura"></span></p>
+            <p>Distância do Sol: <span id="modal-distancia"></span></p>
+            <p>Período orbital: <span id="modal-orbita"></span></p>
+            <p>Período de rotação: <span id="modal-rotacao"></span></p>
+            <p>Satélites naturais: <span id="modal-satelites"></span></p>
+        </div>
+
+    </div>
+
+</dialog>
+
+
+    </section>
+
+
+<section id="comparacao" class="comparacao-section">
+
+    <div class="section-header">
+        <span class="section-label">ANÁLISE PLANETÁRIA</span>
+
+        <h2>Compare os planetas</h2>
+
+        <p>
+            Escolha dois planetas e descubra suas diferenças.
+        </p>
+    </div>
+
+    <div class="comparacao-controles">
+
+        <div>
+            <label for="planeta-1">Primeiro planeta</label>
+            <select id="planeta-1"></select>
+        </div>
+
+        <div>
+            <label for="planeta-2">Segundo planeta</label>
+            <select id="planeta-2"></select>
+        </div>
+
+        <button id="btn-comparar" class="btn-primary">
+            Comparar planetas
+        </button>
+
+    </div>
+
+    <div id="resultado-comparacao">
+        <!-- Resultado gerado pelo JavaScript -->
+    </div>
+
+</section>
+
+
+    <!-- 4. Exploração -->
+    
+<section id="exploracao" class="exploracao-section">
+
+    <div class="section-header">
+        <span class="section-label">UMA VISÃO DO NOSSO SISTEMA</span>
+
+        <h2>Explore o Sistema Solar</h2>
+
+        <p>
+            Selecione um planeta e descubra mais sobre ele.
+        </p>
+    </div>
+
+    <div id="sistema-solar" class="sistema-solar">
+
+        <!-- O Sol e as órbitas serão criados pelo JavaScript -->
+
+    </div>
+
+    <div id="info-exploracao" class="info-exploracao">
+        <h3>Escolha um planeta</h3>
+
+        <p>
+            Clique em um dos planetas para visualizar suas informações.
+        </p>
+    </div>
+
+</section>
+
+
+  </main>
+
+
+  <!-- 5. Rodapé -->
+  <footer id="sobre">
+    <p>Atlas do Sistema Solar</p>
+    <p>Projeto educacional sobre astronomia.</p>
+  </footer>
+
+
+  <script type="module" src="src/main.js"></script>
+
+</body>
+
+</html>
